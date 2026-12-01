@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-09-01",
-  "dataSource": "DISR Resources and Energy Quarterly (auto-updated 2026-09-01)",
+  "lastUpdated": "2026-12-01",
+  "dataSource": "DISR Resources and Energy Quarterly (auto-updated 2026-12-01)",
   "dataSourceUrl": "https://www.industry.gov.au/publications/resources-and-energy-quarterly-december-2025",
   "counterStartDate": "2025-05-03T00:00:00+10:00",
   "annualExportVolumeTonnes": 79200000,
-  "annualExportValueAUD": 55233688000,
+  "annualExportValueAUD": 60325494000,
   "taxRatePercent": 25,
   "japanSharePercent": 32,
   "japanLngTaxYenPerTonne": 1860,
